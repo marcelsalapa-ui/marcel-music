@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marcel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Codystar&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background: #fff;
+      color: #111;
+      font-family: 'Codystar', 'Times New Roman', cursive;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .logo {
+      position: absolute;
+      top: 28px;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+
+    .logo img {
+      height: 60px;
+      width: auto;
+    }
+
+    main {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 80px 40px 60px;
+    }
+
+    .content {
+      width: 100%;
+      max-width: 520px;
+      display: flex;
+      flex-direction: column;
+      gap: 36px;
+    }
+
+    .content video {
+      width: 100%;
+      display: block;
+      background: #fff;
+    }
+
+    .links-scatter {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .links-scatter a,
+    .links-scatter a:visited {
+      color: #111;
+      text-decoration: none;
+      font-size: 14px;
+      transition: opacity 0.2s;
+    }
+
+    .links-scatter a:hover { opacity: 0.4; }
+
+    @media (max-width: 600px) {
+      .logo { top: 20px; }
+      .logo img { height: 45px; }
+      main { padding: 80px 20px 40px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="logo">
+    <img src="logo.jpg" alt="Marcel">
+  </div>
+
+  <main>
+    <div class="content">
+      <video src="video.mp4" autoplay muted loop playsinline></video>
+      <div class="links-scatter">
+        <a href="https://open.spotify.com/artist/7i1ebCWVn3xPCNcJyUSQNj" target="_blank" style="margin-left: 35%;">spotify</a>
+        <a href="https://www.tiktok.com/@marcelsoundslike" target="_blank" style="margin-left: 5%;">tiktok</a>
+        <a href="https://www.instagram.com/marcelsalapa" target="_blank" style="margin-left: 60%;">instagram</a>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
